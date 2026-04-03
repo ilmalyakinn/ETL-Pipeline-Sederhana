@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Google Sheets credentials
+google-sheets-api.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+.coverage
+
+# Build
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
